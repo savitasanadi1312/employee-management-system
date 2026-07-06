@@ -1,2 +1,2 @@
-# employee-management-system
-A simple Employee Management System developed in C for learning file handling and basic CRUD operations.
+# Employee Management System
+Simple C project using structures and binary file handling.
